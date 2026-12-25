@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Settings (may hold private values)
+.env
+
+# Uploaded PDFs, the vector database and logs - never commit these
+data/uploads/*
+data/chroma_db/*
+logs/*
+!data/uploads/.gitkeep
+!data/chroma_db/.gitkeep
+!logs/.gitkeep
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

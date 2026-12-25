@@ -1,0 +1,19 @@
+# Streamlit settings for Nov AI Assistant
+[server]
+headless = true
+address = "127.0.0.1"      # only reachable through the SSH tunnel (safest default)
+port = 8501
+maxUploadSize = 20         # MB, matches MAX_UPLOAD_MB in config.py
+
+[browser]
+gatherUsageStats = false   # no telemetry
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#1d4ed8"
+backgroundColor = "#fbf9f3"
+secondaryBackgroundColor = "#f3efe3"
+textColor = "#1c1f26"

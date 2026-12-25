@@ -1,0 +1,8 @@
+# Nov AI Assistant - Python dependencies
+# Pinned versions that work together AND support Python 3.10 (Ubuntu 22.04's default).
+# Streamlit 1.66+ needs Python 3.11, so we stay on 1.65.
+streamlit==1.65.0      # web UI
+requests==2.34.2       # talk to the Ollama HTTP API
+pypdf==7.3.1           # read text out of PDF files
+chromadb==1.5.9        # local vector database (stores embeddings on disk)
+python-dotenv==1.2.4   # read settings from the .env file

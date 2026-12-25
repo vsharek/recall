@@ -1,0 +1,84 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 442 >>
+stream
+BT
+/F1 13 Tf
+16 TL
+60 740 Td
+(VedInc GPU Lab Guide - November Batch) Tj T*
+() Tj T*
+(Page 1: Lab virtual machine) Tj T*
+(The lab virtual machine is called nov-gpu-vm-01.) Tj T*
+(It runs in the resource group rg-nov-ai-lab in the Central India region.) Tj T*
+(The VM size is Standard_NC4as_T4_v3 with one NVIDIA Tesla T4 GPU.) Tj T*
+(The T4 GPU has 16 GB of GPU memory.) Tj T*
+(Students connect with SSH using the username azureuser.) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 365 >>
+stream
+BT
+/F1 13 Tf
+16 TL
+60 740 Td
+(Page 2: Network rules) Tj T*
+(The virtual network is vnet-nov-lab with the address space 10.50.0.0/16.) Tj T*
+(The GPU subnet is snet-gpu with the range 10.50.1.0/24.) Tj T*
+(The network security group nsg-gpu allows SSH on port 22 only from the) Tj T*
+(classroom public IP address. Port 11434 used by Ollama is never opened.) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 317 >>
+stream
+BT
+/F1 13 Tf
+16 TL
+60 740 Td
+(Page 3: Cost rules) Tj T*
+(The lab budget is 40 US dollars per student for the whole month.) Tj T*
+(Always deallocate the VM at the end of every class.) Tj T*
+(Stopping the app with Ctrl+C does not stop Azure billing.) Tj T*
+(The instructor checks Cost Management every Friday.) Tj T*
+ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000000816 00000 n 
+0000000942 00000 n 
+0000001358 00000 n 
+0000001484 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+1852
+%%EOF
